@@ -1,0 +1,13 @@
+{
+  "projectId": "67351217",
+  "functions": {
+    "ai-chat": {
+      "hasChanged": false,
+      "hash": "24796a8d061af13e34867252a05e4cae51471f20996d6e07828d9c8d4694fa17"
+    },
+    "payments": {
+      "hasChanged": false,
+      "hash": "df4531358829f97025a9011cdb3e72d3bfb5604b441030bf66d4700b1ee3e8fc"
+    }
+  }
+}
